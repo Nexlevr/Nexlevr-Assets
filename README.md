@@ -4,6 +4,7 @@ Every Nexlevr sticker, banner and card in one place. Click any sticker to open i
 
 - **Need more?** Logos, images, videos and brand material are in the [Nexlevr Drive folder](https://drive.google.com/drive/folders/1wIeJQ9ccNKtN-mXvCjzG6E0jDtJh8OXC?usp=drive_link).
 - **Using an AI assistant?** Give it [stickers.json](https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers.json). It describes every sticker and links to the file.
+- **What can you do with them?** Use them for yourself, and share what you make for free with credit. Ask first for anything paid or for another brand. [Read the asset rights](LICENSE.md).
 
 ## <img src="thumbs/71-robot-hi.webp" height="44" align="absmiddle" alt=""> Janeesh and the robot
 

@@ -1,0 +1,1039 @@
+{
+  "name": "Nexlevr stickers and brand art",
+  "updated": "2026-12-28",
+  "how_to_use": "Match the need to 'description', then use 'url'. All stickers are WebP with a transparent background.",
+  "groups": {
+    "characters": "Comic Janeesh and the Nexlevr robot",
+    "objects": "Things and animals",
+    "slogans": "Text stickers",
+    "logos": "Anchor, name and signature",
+    "photos": "Photos and portraits of Janeesh P"
+  },
+  "colors": {
+    "red": "#DC1411",
+    "black": "#13110F",
+    "cream": "#FBEEDA",
+    "white": "#FFFFFF"
+  },
+  "stickers": [
+    {
+      "id": "01-back-to-back",
+      "group": "characters",
+      "description": "Comic Janeesh and the robot standing back to back",
+      "file": "stickers/01-back-to-back.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/01-back-to-back.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/01-back-to-back.webp",
+      "width": 760,
+      "height": 1048
+    },
+    {
+      "id": "02-be-delusional",
+      "group": "photos",
+      "description": "Janeesh in a maroon suit. Text: Be delusional. Build the impossible.",
+      "file": "stickers/02-be-delusional.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/02-be-delusional.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/02-be-delusional.webp",
+      "width": 1048,
+      "height": 1048
+    },
+    {
+      "id": "03-fist-bump",
+      "group": "characters",
+      "description": "Comic Janeesh and the robot bumping fists",
+      "file": "stickers/03-fist-bump.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/03-fist-bump.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/03-fist-bump.webp",
+      "width": 833,
+      "height": 1048
+    },
+    {
+      "id": "04-robot-snap",
+      "group": "characters",
+      "description": "Robot smiling and making an OK sign",
+      "file": "stickers/04-robot-snap.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/04-robot-snap.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/04-robot-snap.webp",
+      "width": 665,
+      "height": 1048
+    },
+    {
+      "id": "05-maroon-suit",
+      "group": "photos",
+      "description": "Janeesh walking in a maroon suit and sunglasses",
+      "file": "stickers/05-maroon-suit.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/05-maroon-suit.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/05-maroon-suit.webp",
+      "width": 600,
+      "height": 1048
+    },
+    {
+      "id": "06-robot-standing",
+      "group": "characters",
+      "description": "Robot standing, front view",
+      "file": "stickers/06-robot-standing.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/06-robot-standing.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/06-robot-standing.webp",
+      "width": 576,
+      "height": 1048
+    },
+    {
+      "id": "07-cause-nexlevr-is-here-portrait",
+      "group": "photos",
+      "description": "Black and white portrait of Janeesh. Text: 'Cause Nexlevr is here.",
+      "file": "stickers/07-cause-nexlevr-is-here-portrait.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/07-cause-nexlevr-is-here-portrait.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/07-cause-nexlevr-is-here-portrait.webp",
+      "width": 1048,
+      "height": 923
+    },
+    {
+      "id": "08-film-nex",
+      "group": "slogans",
+      "description": "Video player card. Text: Nex",
+      "file": "stickers/08-film-nex.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/08-film-nex.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/08-film-nex.webp",
+      "width": 997,
+      "height": 717
+    },
+    {
+      "id": "09-typewriter",
+      "group": "objects",
+      "description": "Red typewriter. Text: Content marketer",
+      "file": "stickers/09-typewriter.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/09-typewriter.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/09-typewriter.webp",
+      "width": 868,
+      "height": 1048
+    },
+    {
+      "id": "10-suit-walk",
+      "group": "photos",
+      "description": "Janeesh walking in a maroon suit, on the phone",
+      "file": "stickers/10-suit-walk.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/10-suit-walk.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/10-suit-walk.webp",
+      "width": 484,
+      "height": 1048
+    },
+    {
+      "id": "11-film-ultimate-nexlevr",
+      "group": "slogans",
+      "description": "Video player card. Text: Ultimate Nexlevr",
+      "file": "stickers/11-film-ultimate-nexlevr.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/11-film-ultimate-nexlevr.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/11-film-ultimate-nexlevr.webp",
+      "width": 997,
+      "height": 717
+    },
+    {
+      "id": "12-rocket",
+      "group": "objects",
+      "description": "Red rocket taking off",
+      "file": "stickers/12-rocket.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/12-rocket.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/12-rocket.webp",
+      "width": 929,
+      "height": 1048
+    },
+    {
+      "id": "13-boombox",
+      "group": "objects",
+      "description": "Black and red boombox",
+      "file": "stickers/13-boombox.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/13-boombox.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/13-boombox.webp",
+      "width": 1048,
+      "height": 664
+    },
+    {
+      "id": "14-boxing-glove",
+      "group": "objects",
+      "description": "Red boxing glove",
+      "file": "stickers/14-boxing-glove.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/14-boxing-glove.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/14-boxing-glove.webp",
+      "width": 797,
+      "height": 1048
+    },
+    {
+      "id": "15-chess-king",
+      "group": "objects",
+      "description": "Black chess king",
+      "file": "stickers/15-chess-king.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/15-chess-king.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/15-chess-king.webp",
+      "width": 496,
+      "height": 1048
+    },
+    {
+      "id": "16-coffee-cup",
+      "group": "objects",
+      "description": "Red takeaway coffee cup",
+      "file": "stickers/16-coffee-cup.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/16-coffee-cup.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/16-coffee-cup.webp",
+      "width": 709,
+      "height": 1048
+    },
+    {
+      "id": "17-brain-in-shades",
+      "group": "objects",
+      "description": "Brain wearing sunglasses",
+      "file": "stickers/17-brain-in-shades.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/17-brain-in-shades.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/17-brain-in-shades.webp",
+      "width": 1048,
+      "height": 929
+    },
+    {
+      "id": "18-money-and-crown",
+      "group": "objects",
+      "description": "Stack of cash with a gold crown",
+      "file": "stickers/18-money-and-crown.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/18-money-and-crown.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/18-money-and-crown.webp",
+      "width": 1048,
+      "height": 1017
+    },
+    {
+      "id": "19-dumbbell",
+      "group": "objects",
+      "description": "Red and black dumbbell",
+      "file": "stickers/19-dumbbell.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/19-dumbbell.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/19-dumbbell.webp",
+      "width": 1048,
+      "height": 648
+    },
+    {
+      "id": "20-trophy",
+      "group": "objects",
+      "description": "Red trophy with the Nexlevr name",
+      "file": "stickers/20-trophy.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/20-trophy.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/20-trophy.webp",
+      "width": 961,
+      "height": 1048
+    },
+    {
+      "id": "21-laptop",
+      "group": "objects",
+      "description": "Laptop with the anchor bursting from the screen",
+      "file": "stickers/21-laptop.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/21-laptop.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/21-laptop.webp",
+      "width": 1037,
+      "height": 1048
+    },
+    {
+      "id": "22-panther",
+      "group": "objects",
+      "description": "Roaring black panther",
+      "file": "stickers/22-panther.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/22-panther.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/22-panther.webp",
+      "width": 1048,
+      "height": 977
+    },
+    {
+      "id": "23-flaming-heart",
+      "group": "objects",
+      "description": "Red heart on fire",
+      "file": "stickers/23-flaming-heart.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/23-flaming-heart.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/23-flaming-heart.webp",
+      "width": 765,
+      "height": 1048
+    },
+    {
+      "id": "24-philosopher",
+      "group": "objects",
+      "description": "Greek bust wearing red sunglasses",
+      "file": "stickers/24-philosopher.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/24-philosopher.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/24-philosopher.webp",
+      "width": 912,
+      "height": 1048
+    },
+    {
+      "id": "25-lit-match",
+      "group": "objects",
+      "description": "Hand holding a lit match",
+      "file": "stickers/25-lit-match.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/25-lit-match.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/25-lit-match.webp",
+      "width": 692,
+      "height": 1048
+    },
+    {
+      "id": "26-rotary-phone",
+      "group": "objects",
+      "description": "Vintage rotary phone",
+      "file": "stickers/26-rotary-phone.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/26-rotary-phone.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/26-rotary-phone.webp",
+      "width": 1048,
+      "height": 776
+    },
+    {
+      "id": "27-tiger",
+      "group": "objects",
+      "description": "Roaring tiger",
+      "file": "stickers/27-tiger.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/27-tiger.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/27-tiger.webp",
+      "width": 1048,
+      "height": 975
+    },
+    {
+      "id": "28-microphone",
+      "group": "objects",
+      "description": "Vintage microphone",
+      "file": "stickers/28-microphone.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/28-microphone.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/28-microphone.webp",
+      "width": 840,
+      "height": 1048
+    },
+    {
+      "id": "29-tv-eye",
+      "group": "objects",
+      "description": "Old TV showing an eye",
+      "file": "stickers/29-tv-eye.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/29-tv-eye.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/29-tv-eye.webp",
+      "width": 1048,
+      "height": 860
+    },
+    {
+      "id": "30-astronaut",
+      "group": "objects",
+      "description": "Astronaut giving a thumbs up",
+      "file": "stickers/30-astronaut.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/30-astronaut.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/30-astronaut.webp",
+      "width": 1048,
+      "height": 1028
+    },
+    {
+      "id": "31-fountain-pen",
+      "group": "objects",
+      "description": "Hand holding a fountain pen",
+      "file": "stickers/31-fountain-pen.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/31-fountain-pen.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/31-fountain-pen.webp",
+      "width": 657,
+      "height": 1048
+    },
+    {
+      "id": "32-camera",
+      "group": "objects",
+      "description": "Vintage film camera",
+      "file": "stickers/32-camera.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/32-camera.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/32-camera.webp",
+      "width": 1017,
+      "height": 1048
+    },
+    {
+      "id": "33-human-and-robot-hands",
+      "group": "objects",
+      "description": "Human hand and robot hand reaching for each other",
+      "file": "stickers/33-human-and-robot-hands.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/33-human-and-robot-hands.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/33-human-and-robot-hands.webp",
+      "width": 1048,
+      "height": 592
+    },
+    {
+      "id": "34-eagle",
+      "group": "objects",
+      "description": "Eagle carrying the anchor",
+      "file": "stickers/34-eagle.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/34-eagle.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/34-eagle.webp",
+      "width": 1037,
+      "height": 1048
+    },
+    {
+      "id": "35-auto-rickshaw",
+      "group": "objects",
+      "description": "Auto rickshaw with the Nexlevr anchor",
+      "file": "stickers/35-auto-rickshaw.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/35-auto-rickshaw.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/35-auto-rickshaw.webp",
+      "width": 1048,
+      "height": 985
+    },
+    {
+      "id": "36-nexlevr-logo",
+      "group": "logos",
+      "description": "Anchor and Nexlevr name on black",
+      "file": "stickers/36-nexlevr-logo.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/36-nexlevr-logo.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/36-nexlevr-logo.webp",
+      "width": 986,
+      "height": 464
+    },
+    {
+      "id": "37-vera-level-tamil",
+      "group": "slogans",
+      "description": "Tamil text: Vera level (next level)",
+      "file": "stickers/37-vera-level-tamil.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/37-vera-level-tamil.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/37-vera-level-tamil.webp",
+      "width": 1048,
+      "height": 503
+    },
+    {
+      "id": "38-build-the-impossible",
+      "group": "slogans",
+      "description": "Text: Build the impossible.",
+      "file": "stickers/38-build-the-impossible.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/38-build-the-impossible.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/38-build-the-impossible.webp",
+      "width": 1012,
+      "height": 475
+    },
+    {
+      "id": "39-daddys-home",
+      "group": "slogans",
+      "description": "Text: Daddy's home.",
+      "file": "stickers/39-daddys-home.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/39-daddys-home.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/39-daddys-home.webp",
+      "width": 1001,
+      "height": 602
+    },
+    {
+      "id": "40-nexlevr-anchor",
+      "group": "logos",
+      "description": "White anchor in a red circle",
+      "file": "stickers/40-nexlevr-anchor.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/40-nexlevr-anchor.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/40-nexlevr-anchor.webp",
+      "width": 813,
+      "height": 813
+    },
+    {
+      "id": "41-first-at-ssn-envision-buildathon",
+      "group": "slogans",
+      "description": "Ticket. Text: 1st, SSN Envision Buildathon",
+      "file": "stickers/41-first-at-ssn-envision-buildathon.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/41-first-at-ssn-envision-buildathon.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/41-first-at-ssn-envision-buildathon.webp",
+      "width": 929,
+      "height": 382
+    },
+    {
+      "id": "42-jaas-janeesh-as-a-service",
+      "group": "slogans",
+      "description": "Text: JAAS, Janeesh As A Service",
+      "file": "stickers/42-jaas-janeesh-as-a-service.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/42-jaas-janeesh-as-a-service.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/42-jaas-janeesh-as-a-service.webp",
+      "width": 945,
+      "height": 496
+    },
+    {
+      "id": "43-we-are-your-leverage",
+      "group": "slogans",
+      "description": "Text: We are your Leverage.",
+      "file": "stickers/43-we-are-your-leverage.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/43-we-are-your-leverage.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/43-we-are-your-leverage.webp",
+      "width": 954,
+      "height": 478
+    },
+    {
+      "id": "44-future-billionaire",
+      "group": "slogans",
+      "description": "Text: Future billionaire",
+      "file": "stickers/44-future-billionaire.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/44-future-billionaire.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/44-future-billionaire.webp",
+      "width": 1021,
+      "height": 262
+    },
+    {
+      "id": "45-the-unfair-advantage",
+      "group": "slogans",
+      "description": "Text: The unfair advantage",
+      "file": "stickers/45-the-unfair-advantage.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/45-the-unfair-advantage.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/45-the-unfair-advantage.webp",
+      "width": 1026,
+      "height": 237
+    },
+    {
+      "id": "46-close-the-engineering-colleges",
+      "group": "slogans",
+      "description": "Poster. Text: Close the engineering colleges. 'Cause Nexlevr is here.",
+      "file": "stickers/46-close-the-engineering-colleges.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/46-close-the-engineering-colleges.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/46-close-the-engineering-colleges.webp",
+      "width": 748,
+      "height": 908
+    },
+    {
+      "id": "48-ace-of-anchors-card",
+      "group": "photos",
+      "description": "Playing card with Janeesh as the face card",
+      "file": "stickers/48-ace-of-anchors-card.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/48-ace-of-anchors-card.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/48-ace-of-anchors-card.webp",
+      "width": 630,
+      "height": 902
+    },
+    {
+      "id": "49-new-version-of-the-world",
+      "group": "slogans",
+      "description": "Book cover. Text: A new version of the world is available.",
+      "file": "stickers/49-new-version-of-the-world.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/49-new-version-of-the-world.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/49-new-version-of-the-world.webp",
+      "width": 924,
+      "height": 1048
+    },
+    {
+      "id": "50-robot-power-up",
+      "group": "characters",
+      "description": "Robot powering up",
+      "file": "stickers/50-robot-power-up.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/50-robot-power-up.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/50-robot-power-up.webp",
+      "width": 672,
+      "height": 1048
+    },
+    {
+      "id": "52-brown-suit",
+      "group": "photos",
+      "description": "Janeesh seated in a brown suit",
+      "file": "stickers/52-brown-suit.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/52-brown-suit.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/52-brown-suit.webp",
+      "width": 1048,
+      "height": 1043
+    },
+    {
+      "id": "53-film-blast",
+      "group": "slogans",
+      "description": "Video player card. Text: Blast",
+      "file": "stickers/53-film-blast.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/53-film-blast.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/53-film-blast.webp",
+      "width": 929,
+      "height": 667
+    },
+    {
+      "id": "54-cause-nexlevr-is-here-strip",
+      "group": "slogans",
+      "description": "Text strip: 'Cause Nexlevr is here.",
+      "file": "stickers/54-cause-nexlevr-is-here-strip.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/54-cause-nexlevr-is-here-strip.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/54-cause-nexlevr-is-here-strip.webp",
+      "width": 1048,
+      "height": 317
+    },
+    {
+      "id": "55-film-im-from-the-future",
+      "group": "slogans",
+      "description": "Video player card. Text: I'm from the future",
+      "file": "stickers/55-film-im-from-the-future.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/55-film-im-from-the-future.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/55-film-im-from-the-future.webp",
+      "width": 929,
+      "height": 667
+    },
+    {
+      "id": "56-duo-scooter",
+      "group": "characters",
+      "description": "Comic Janeesh and the robot riding a red scooter",
+      "file": "stickers/56-duo-scooter.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/56-duo-scooter.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/56-duo-scooter.webp",
+      "width": 801,
+      "height": 1048
+    },
+    {
+      "id": "57-duo-high-five",
+      "group": "characters",
+      "description": "Comic Janeesh and the robot jumping for a high five",
+      "file": "stickers/57-duo-high-five.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/57-duo-high-five.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/57-duo-high-five.webp",
+      "width": 1020,
+      "height": 1048
+    },
+    {
+      "id": "58-duo-selfie",
+      "group": "characters",
+      "description": "Comic Janeesh and the robot taking a selfie",
+      "file": "stickers/58-duo-selfie.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/58-duo-selfie.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/58-duo-selfie.webp",
+      "width": 1048,
+      "height": 896
+    },
+    {
+      "id": "59-duo-shoulder-ride",
+      "group": "characters",
+      "description": "Comic Janeesh riding on the robot's shoulders",
+      "file": "stickers/59-duo-shoulder-ride.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/59-duo-shoulder-ride.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/59-duo-shoulder-ride.webp",
+      "width": 605,
+      "height": 1048
+    },
+    {
+      "id": "60-robot-rocket-ride",
+      "group": "characters",
+      "description": "Robot riding a red rocket",
+      "file": "stickers/60-robot-rocket-ride.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/60-robot-rocket-ride.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/60-robot-rocket-ride.webp",
+      "width": 1011,
+      "height": 1048
+    },
+    {
+      "id": "61-robot-gym",
+      "group": "characters",
+      "description": "Robot lifting a barbell",
+      "file": "stickers/61-robot-gym.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/61-robot-gym.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/61-robot-gym.webp",
+      "width": 1048,
+      "height": 1001
+    },
+    {
+      "id": "62-robot-laptop",
+      "group": "characters",
+      "description": "Robot sitting with a laptop",
+      "file": "stickers/62-robot-laptop.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/62-robot-laptop.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/62-robot-laptop.webp",
+      "width": 709,
+      "height": 1048
+    },
+    {
+      "id": "63-robot-sleep",
+      "group": "characters",
+      "description": "Robot asleep hugging a pillow",
+      "file": "stickers/63-robot-sleep.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/63-robot-sleep.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/63-robot-sleep.webp",
+      "width": 793,
+      "height": 1048
+    },
+    {
+      "id": "64-robot-dance",
+      "group": "characters",
+      "description": "Robot dancing",
+      "file": "stickers/64-robot-dance.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/64-robot-dance.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/64-robot-dance.webp",
+      "width": 749,
+      "height": 1048
+    },
+    {
+      "id": "65-janeesh-working",
+      "group": "characters",
+      "description": "Comic Janeesh working at a desk",
+      "file": "stickers/65-janeesh-working.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/65-janeesh-working.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/65-janeesh-working.webp",
+      "width": 797,
+      "height": 1048
+    },
+    {
+      "id": "66-janeesh-cool",
+      "group": "characters",
+      "description": "Comic Janeesh in sunglasses",
+      "file": "stickers/66-janeesh-cool.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/66-janeesh-cool.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/66-janeesh-cool.webp",
+      "width": 461,
+      "height": 1048
+    },
+    {
+      "id": "67-janeesh-megaphone",
+      "group": "characters",
+      "description": "Comic Janeesh shouting into a megaphone",
+      "file": "stickers/67-janeesh-megaphone.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/67-janeesh-megaphone.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/67-janeesh-megaphone.webp",
+      "width": 692,
+      "height": 1048
+    },
+    {
+      "id": "68-janeesh-gym",
+      "group": "characters",
+      "description": "Comic Janeesh lifting a dumbbell",
+      "file": "stickers/68-janeesh-gym.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/68-janeesh-gym.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/68-janeesh-gym.webp",
+      "width": 585,
+      "height": 1048
+    },
+    {
+      "id": "69-janeesh-boss-chair",
+      "group": "characters",
+      "description": "Comic Janeesh in an office chair",
+      "file": "stickers/69-janeesh-boss-chair.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/69-janeesh-boss-chair.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/69-janeesh-boss-chair.webp",
+      "width": 672,
+      "height": 1048
+    },
+    {
+      "id": "70-janeesh-you",
+      "group": "characters",
+      "description": "Comic Janeesh pointing at you",
+      "file": "stickers/70-janeesh-you.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/70-janeesh-you.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/70-janeesh-you.webp",
+      "width": 477,
+      "height": 1048
+    },
+    {
+      "id": "71-robot-hi",
+      "group": "characters",
+      "description": "Robot waving hello",
+      "file": "stickers/71-robot-hi.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/71-robot-hi.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/71-robot-hi.webp",
+      "width": 716,
+      "height": 1048
+    },
+    {
+      "id": "72-robot-love",
+      "group": "characters",
+      "description": "Robot holding a red heart",
+      "file": "stickers/72-robot-love.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/72-robot-love.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/72-robot-love.webp",
+      "width": 561,
+      "height": 1048
+    },
+    {
+      "id": "73-robot-angry",
+      "group": "characters",
+      "description": "Angry robot",
+      "file": "stickers/73-robot-angry.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/73-robot-angry.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/73-robot-angry.webp",
+      "width": 665,
+      "height": 1048
+    },
+    {
+      "id": "74-robot-shocked",
+      "group": "characters",
+      "description": "Shocked robot",
+      "file": "stickers/74-robot-shocked.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/74-robot-shocked.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/74-robot-shocked.webp",
+      "width": 564,
+      "height": 1048
+    },
+    {
+      "id": "75-robot-thumbs-up",
+      "group": "characters",
+      "description": "Robot giving a thumbs up",
+      "file": "stickers/75-robot-thumbs-up.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/75-robot-thumbs-up.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/75-robot-thumbs-up.webp",
+      "width": 675,
+      "height": 1048
+    },
+    {
+      "id": "76-robot-coffee",
+      "group": "characters",
+      "description": "Robot drinking coffee",
+      "file": "stickers/76-robot-coffee.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/76-robot-coffee.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/76-robot-coffee.webp",
+      "width": 592,
+      "height": 1048
+    },
+    {
+      "id": "77-robot-cool",
+      "group": "characters",
+      "description": "Robot in sunglasses with arms crossed",
+      "file": "stickers/77-robot-cool.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/77-robot-cool.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/77-robot-cool.webp",
+      "width": 580,
+      "height": 1048
+    },
+    {
+      "id": "78-founder-badge",
+      "group": "photos",
+      "description": "Janeesh holding a founder badge",
+      "file": "stickers/78-founder-badge.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/78-founder-badge.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/78-founder-badge.webp",
+      "width": 1048,
+      "height": 1048
+    },
+    {
+      "id": "79-respect-the-single-community",
+      "group": "photos",
+      "description": "Janeesh holding a badge. Text: Please respect the single community",
+      "file": "stickers/79-respect-the-single-community.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/79-respect-the-single-community.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/79-respect-the-single-community.webp",
+      "width": 1011,
+      "height": 1048
+    },
+    {
+      "id": "80-thank-you-badge",
+      "group": "photos",
+      "description": "Janeesh holding a badge. Text: Thank you",
+      "file": "stickers/80-thank-you-badge.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/80-thank-you-badge.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/80-thank-you-badge.webp",
+      "width": 1048,
+      "height": 1048
+    },
+    {
+      "id": "81-red-chair",
+      "group": "photos",
+      "description": "Janeesh sitting on a red chair",
+      "file": "stickers/81-red-chair.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/81-red-chair.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/81-red-chair.webp",
+      "width": 697,
+      "height": 1048
+    },
+    {
+      "id": "82-navy-suit",
+      "group": "photos",
+      "description": "Janeesh standing in a navy suit",
+      "file": "stickers/82-navy-suit.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/82-navy-suit.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/82-navy-suit.webp",
+      "width": 561,
+      "height": 1048
+    },
+    {
+      "id": "83-comic-red-suit",
+      "group": "photos",
+      "description": "Comic-style portrait of Janeesh in a red suit",
+      "file": "stickers/83-comic-red-suit.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/83-comic-red-suit.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/83-comic-red-suit.webp",
+      "width": 896,
+      "height": 1048
+    },
+    {
+      "id": "84-halftone-shades",
+      "group": "photos",
+      "description": "Halftone portrait of Janeesh in sunglasses",
+      "file": "stickers/84-halftone-shades.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/84-halftone-shades.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/84-halftone-shades.webp",
+      "width": 1048,
+      "height": 917
+    },
+    {
+      "id": "85-comic-black-blazer",
+      "group": "photos",
+      "description": "Comic-style portrait of Janeesh in a black blazer",
+      "file": "stickers/85-comic-black-blazer.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/85-comic-black-blazer.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/85-comic-black-blazer.webp",
+      "width": 1048,
+      "height": 964
+    },
+    {
+      "id": "86-janeesh-driving",
+      "group": "photos",
+      "description": "Janeesh driving. Text: Janeesh P",
+      "file": "stickers/86-janeesh-driving.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/86-janeesh-driving.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/86-janeesh-driving.webp",
+      "width": 764,
+      "height": 898
+    },
+    {
+      "id": "87-janeesh-at-night",
+      "group": "photos",
+      "description": "Janeesh at night. Text: Janeesh P",
+      "file": "stickers/87-janeesh-at-night.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/87-janeesh-at-night.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/87-janeesh-at-night.webp",
+      "width": 764,
+      "height": 898
+    },
+    {
+      "id": "88-duo-chess",
+      "group": "characters",
+      "description": "Comic Janeesh and the robot playing chess",
+      "file": "stickers/88-duo-chess.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/88-duo-chess.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/88-duo-chess.webp",
+      "width": 1048,
+      "height": 856
+    },
+    {
+      "id": "89-duo-robot-works-i-nap",
+      "group": "characters",
+      "description": "Robot works on a laptop while comic Janeesh naps",
+      "file": "stickers/89-duo-robot-works-i-nap.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/89-duo-robot-works-i-nap.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/89-duo-robot-works-i-nap.webp",
+      "width": 1048,
+      "height": 613
+    },
+    {
+      "id": "90-red-sun-shadow",
+      "group": "photos",
+      "description": "Silhouette of Janeesh against a red sun",
+      "file": "stickers/90-red-sun-shadow.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/90-red-sun-shadow.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/90-red-sun-shadow.webp",
+      "width": 1045,
+      "height": 1048
+    },
+    {
+      "id": "91-janeesh-p-signature",
+      "group": "logos",
+      "description": "Red signature: Janeesh P",
+      "file": "stickers/91-janeesh-p-signature.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/91-janeesh-p-signature.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/91-janeesh-p-signature.webp",
+      "width": 1048,
+      "height": 344
+    },
+    {
+      "id": "92-ship-or-it-doesnt-exist",
+      "group": "slogans",
+      "description": "Text: Ship or it doesn't exist.",
+      "file": "stickers/92-ship-or-it-doesnt-exist.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/92-ship-or-it-doesnt-exist.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/92-ship-or-it-doesnt-exist.webp",
+      "width": 1012,
+      "height": 473
+    },
+    {
+      "id": "93-outcomes-over-output",
+      "group": "slogans",
+      "description": "Text: Outcomes over output",
+      "file": "stickers/93-outcomes-over-output.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/93-outcomes-over-output.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/93-outcomes-over-output.webp",
+      "width": 1010,
+      "height": 509
+    },
+    {
+      "id": "94-business-x-tech-x-psychology",
+      "group": "slogans",
+      "description": "Text: Business x Tech x Psychology",
+      "file": "stickers/94-business-x-tech-x-psychology.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/94-business-x-tech-x-psychology.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/94-business-x-tech-x-psychology.webp",
+      "width": 1025,
+      "height": 350
+    },
+    {
+      "id": "95-generalist-builder-strategist",
+      "group": "slogans",
+      "description": "Text: Generalist, builder, strategist",
+      "file": "stickers/95-generalist-builder-strategist.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/95-generalist-builder-strategist.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/95-generalist-builder-strategist.webp",
+      "width": 1018,
+      "height": 373
+    },
+    {
+      "id": "96-anchor-mark",
+      "group": "logos",
+      "description": "Red anchor with a transparent background",
+      "file": "stickers/96-anchor-mark.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/96-anchor-mark.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/96-anchor-mark.webp",
+      "width": 497,
+      "height": 620
+    },
+    {
+      "id": "97-nexlevr-portrait-poster",
+      "group": "photos",
+      "description": "Poster of Janeesh in a red suit. Text: Nexlevr",
+      "file": "stickers/97-nexlevr-portrait-poster.webp",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/97-nexlevr-portrait-poster.webp",
+      "thumbnail": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/97-nexlevr-portrait-poster.webp",
+      "width": 1048,
+      "height": 1048
+    }
+  ],
+  "banners": [
+    {
+      "id": "nexlevr",
+      "description": "We are your leverage. Main Nexlevr banner",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/nexlevr.webp"
+    },
+    {
+      "id": "skill-stack",
+      "description": "The Skill Stack",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/skill-stack.webp"
+    },
+    {
+      "id": "internship-tasks",
+      "description": "Internship tasks",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/internship-tasks.webp"
+    },
+    {
+      "id": "tasks-pdf",
+      "description": "PDF library",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/tasks-pdf.webp"
+    },
+    {
+      "id": "intern-directory",
+      "description": "Intern directory",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/intern-directory.webp"
+    },
+    {
+      "id": "ai-marketing-tasks",
+      "description": "AI marketing tasks",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/ai-marketing-tasks.webp"
+    },
+    {
+      "id": "brand-assets",
+      "description": "Stickers and brand art",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/brand-assets.webp"
+    }
+  ],
+  "cards": [
+    {
+      "id": "apply",
+      "description": "Apply for free",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/apply.webp"
+    },
+    {
+      "id": "tasks",
+      "description": "Browse tasks",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/tasks.webp"
+    },
+    {
+      "id": "certificate",
+      "description": "Check certificate",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/certificate.webp"
+    },
+    {
+      "id": "call",
+      "description": "Book a call",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/call.webp"
+    },
+    {
+      "id": "skill-stack",
+      "description": "Skill Stack",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/skill-stack.webp"
+    },
+    {
+      "id": "stickers",
+      "description": "Get stickers",
+      "url": "https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/stickers.webp"
+    }
+  ]
+}

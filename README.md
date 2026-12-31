@@ -3,8 +3,18 @@
 Every Nexlevr sticker, banner and card in one place. Click any sticker to open it at full size, then use the download button.
 
 - **Need more?** Logos, images, videos and brand material are in the [Nexlevr Drive folder](https://drive.google.com/drive/folders/1wIeJQ9ccNKtN-mXvCjzG6E0jDtJh8OXC?usp=drive_link).
-- **Using an AI assistant?** Give it [stickers.json](https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers.json). It describes every sticker and links to the file.
+- **Using an AI assistant?** Give it [stickers.json](https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers.json). It describes every sticker and links to the file. The new pack has [its own list](sticker-pack/stickers.json).
 - **What can you do with them?** Use them for yourself, and share what you make for free with credit. Ask first for anything paid or for another brand. [Read the asset rights](LICENSE.md).
+
+## New: sticker pack and crew drop
+
+<p align="center">
+<a href="sticker-pack/README.md"><img src="sticker-pack/thumbs/cover.webp" width="31%" alt="Janeesh sticker pack: 256 stickers in 16 sets"></a>
+<a href="crew-drop/README.md"><img src="crew-drop/thumbs/2-crew-set.webp" width="37%" alt="Nexlevr crew drop: tee, cap and bottle"></a>
+</p>
+
+- **[Janeesh sticker pack](sticker-pack/README.md):** 256 stickers in 16 sets, for print and WhatsApp.
+- **[Nexlevr crew drop](crew-drop/README.md):** tees, caps, bags, bottles and more, with the print files.
 
 ## <img src="thumbs/71-robot-hi.webp" height="44" align="absmiddle" alt=""> Janeesh and the robot
 

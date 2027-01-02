@@ -172,5 +172,8 @@ Every Nexlevr sticker, banner and card in one place. Click any sticker to open i
 | Cream | `#FBEEDA` |
 | White | `#FFFFFF` |
 
-<!-- see-every-repo -->
+<!-- nexlevr-links:start -->
+<p align="center"><a href="https://nexlevr.janeeshp.com"><strong>Nexlevr website</strong></a> &nbsp;|&nbsp; <a href="https://nexproof.janeeshp.com"><strong>Courses and tasks on NexProof</strong></a> &nbsp;|&nbsp; <a href="https://nexlevr.github.io/Nexlevr/repos/"><strong>Every repo</strong></a></p>
+
 <p align="center"><a href="https://github.com/Nexlevr"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-all.webp" alt="See every Nexlevr repo" width="100%"></a></p>
+<!-- nexlevr-links:end -->

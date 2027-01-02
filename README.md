@@ -9,11 +9,11 @@ Every Nexlevr sticker, banner and card in one place. Click any sticker to open i
 ## New: sticker pack and crew drop
 
 <p align="center">
-<a href="sticker-pack/README.md"><img src="sticker-pack/thumbs/cover.webp" width="31%" alt="Janeesh sticker pack: 256 stickers in 16 sets"></a>
+<a href="sticker-pack/README.md"><img src="sticker-pack/thumbs/cover.webp" width="31%" alt="Janeesh sticker pack"></a>
 <a href="crew-drop/README.md"><img src="crew-drop/thumbs/2-crew-set.webp" width="37%" alt="Nexlevr crew drop: tee, cap and bottle"></a>
 </p>
 
-- **[Janeesh sticker pack](sticker-pack/README.md):** 256 stickers in 16 sets, for print and WhatsApp.
+- **[Janeesh sticker pack](sticker-pack/README.md):** stickers in themed sets, for print and WhatsApp.
 - **[Nexlevr crew drop](crew-drop/README.md):** tees, caps, bags, bottles and more, with the print files.
 
 ## <img src="thumbs/71-robot-hi.webp" height="44" align="absmiddle" alt=""> Janeesh and the robot
@@ -145,6 +145,14 @@ Every Nexlevr sticker, banner and card in one place. Click any sticker to open i
 <a href="banners/intern-directory.webp"><img src="banners/intern-directory.webp" width="49%" alt="Intern directory"></a>
 <a href="banners/ai-marketing-tasks.webp"><img src="banners/ai-marketing-tasks.webp" width="49%" alt="AI marketing tasks"></a>
 <a href="banners/brand-assets.webp"><img src="banners/brand-assets.webp" width="49%" alt="Stickers and brand art"></a>
+<a href="banners/everything-nexlevr.webp"><img src="banners/everything-nexlevr.webp" width="49%" alt="Everything Nexlevr"></a>
+<a href="banners/task-hub.webp"><img src="banners/task-hub.webp" width="49%" alt="Task Hub"></a>
+<a href="banners/traditional-courses.webp"><img src="banners/traditional-courses.webp" width="49%" alt="Traditional courses"></a>
+<a href="banners/work-with-ai.webp"><img src="banners/work-with-ai.webp" width="49%" alt="Work with AI"></a>
+<a href="banners/free-ai-tools.webp"><img src="banners/free-ai-tools.webp" width="49%" alt="Free AI tools"></a>
+<a href="banners/whatsapp-automation.webp"><img src="banners/whatsapp-automation.webp" width="49%" alt="WhatsApp automation"></a>
+<a href="banners/3d-website.webp"><img src="banners/3d-website.webp" width="49%" alt="Nexlevr in 3D"></a>
+<a href="banners/janeesh-x-nexlevr.webp"><img src="banners/janeesh-x-nexlevr.webp" width="49%" alt="Janeesh x Nexlevr"></a>
 
 ## Cards
 
@@ -163,3 +171,6 @@ Every Nexlevr sticker, banner and card in one place. Click any sticker to open i
 | Black | `#13110F` |
 | Cream | `#FBEEDA` |
 | White | `#FFFFFF` |
+
+<!-- see-every-repo -->
+<p align="center"><a href="https://github.com/Nexlevr"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-all.webp" alt="See every Nexlevr repo" width="100%"></a></p>
